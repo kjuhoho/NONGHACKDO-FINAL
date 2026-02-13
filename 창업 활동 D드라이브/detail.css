@@ -1,0 +1,100 @@
+body {
+    background-color: #121212;
+    color: #eee;
+}
+
+.detail-container {
+    width: 100%;
+}
+
+.detail-header {
+    height: 60vh;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    color: #fff;
+    position: relative;
+    background-size: cover;
+    background-position: center;
+}
+
+.detail-header::before {
+    content: '';
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background: rgba(0, 0, 0, 0.5);
+}
+
+.detail-header h1, .detail-header p {
+    position: relative;
+    z-index: 2;
+    text-shadow: 2px 2px 8px rgba(0, 0, 0, 0.7);
+}
+
+.detail-header h1 {
+    font-size: 3.5em;
+}
+
+.detail-header p {
+    font-size: 1.3em;
+}
+
+/* 각 지역별 배경 이미지 */
+.tongyeong-header {
+    background-image: url('https://images.unsplash.com/photo-1678234937353-9b473c8d146b?q=80&w=1932&auto=format&fit=crop');
+}
+
+.sacheon-header {
+    background-image: url('https://images.unsplash.com/photo-1593098799476-2d4b4748a75a?q=80&w=2070&auto=format&fit=crop');
+}
+
+.namhae-header {
+    background-image: url('https://images.unsplash.com/photo-1596374425894-3a47549b0c9a?q=80&w=1935&auto=format&fit=crop');
+}
+
+.geoje-header {
+    background-image: url('https://images.unsplash.com/photo-1633254358542-352b05e17399?q=80&w=1974&auto=format&fit=crop');
+}
+
+.detail-content {
+    max-width: 800px;
+    margin: 50px auto;
+    padding: 0 20px;
+}
+
+.detail-content section {
+    margin-bottom: 50px;
+}
+
+.detail-content h2 {
+    font-size: 2em;
+    color: #00bcd4;
+    border-left: 4px solid #00bcd4;
+    padding-left: 15px;
+    margin-bottom: 30px;
+}
+
+.detail-content article {
+    margin-bottom: 25px;
+    background-color: #1e1e1e;
+    padding: 20px;
+    border-radius: 8px;
+}
+
+.detail-content h3 {
+    font-size: 1.4em;
+    margin-top: 0;
+    margin-bottom: 10px;
+}
+
+.detail-content p {
+    font-size: 1em;
+    line-height: 1.7;
+    color: #ccc;
+    margin: 0;
+}
